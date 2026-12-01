@@ -3,95 +3,95 @@
 
 Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-pages/latest_fund_strategy.html) - [Fund charts](https://famantic-net.github.io/fundrider-pages/latest_fund_series_charts.html) - [Integral score](https://famantic-net.github.io/fundrider-pages/latest_fund_series_scores.integrals.html)
 
-**Market breadth:** 159 of 333 funds trending up (48%) - mixed. Median momentum -0.16.
+**Market breadth:** 204 of 333 funds trending up (61%) - broad uptrend. Median momentum 0.46.
 
-**Defensive fallback** (rotate here if breadth turns poor): seligson & co euroobligation a (momentum 1.19).
+**Defensive fallback** (rotate here if breadth turns poor): seb realräntefond d (momentum 1.15).
 
 ### Top 10 strategy funds
 
-|   # | Fund                                          |   Score |   Momentum | Volatility   | 1m    | 3m    | 6m    |
-|----:|:----------------------------------------------|--------:|-----------:|:-------------|:------|:------|:------|
-|   1 | amundi funds sbi fm india equity a2           |  212.86 |       14.5 | 18.5%        | 20.8% | 18.9% | 26.2% |
-|   2 | blackrock - india a2                          |  190.87 |      13.47 | 20.0%        | 18.0% | 17.8% | 31.2% |
-|   3 | franklin india fund a                         |  188.21 |      13.29 | 20.0%        | 19.4% | 14.0% | 26.2% |
-|   4 | nordea indienfond                             |  180.34 |      12.41 | 18.9%        | 17.5% | 16.4% | 28.2% |
-|   5 | kotak funds - india growth fund               |  179.33 |      12.49 | 19.4%        | 18.0% | 15.1% | 25.6% |
-|   6 | healthinvest small & mid cap healthcare       |  176.46 |      13.79 | 25.0%        | 14.0% | 13.8% | 30.3% |
-|   7 | seligson & co global top 25 pharmaceuticals a |   159.6 |      11.62 | 21.4%        | 8.4%  | 15.1% | 31.2% |
-|   8 | bl - american small & mid caps b              |  158.61 |         11 | 19.2%        | 8.6%  | 14.0% | 22.2% |
-|   9 | dnb health care s                             |  153.51 |      10.99 | 20.6%        | 8.4%  | 11.4% | 31.2% |
-|  10 | pictet indian equities r                      |  149.82 |      10.36 | 19.1%        | 15.6% | 11.2% | 21.6% |
+|   # | Fund                                    |   Score |   Momentum | Volatility   | 1m    | 3m    | 6m    |
+|----:|:----------------------------------------|--------:|-----------:|:-------------|:------|:------|:------|
+|   1 | franklin india fund a                   |  205.71 |      14.52 | 20.0%        | 21.3% | 17.2% | 27.9% |
+|   2 | amundi funds sbi fm india equity a2     |  195.99 |      13.36 | 18.5%        | 18.6% | 18.3% | 27.4% |
+|   3 | healthinvest small & mid cap healthcare |  174.43 |      13.58 | 24.8%        | 13.2% | 14.3% | 29.7% |
+|   4 | nordea indienfond                       |  167.29 |       11.5 | 18.9%        | 15.6% | 14.8% | 27.6% |
+|   5 | blackrock - india a2                    |  164.48 |      11.78 | 20.6%        | 14.8% | 14.3% | 29.1% |
+|   6 | bl - american small & mid caps b        |  158.61 |         11 | 19.2%        | 8.6%  | 14.0% | 22.2% |
+|   7 | skagen global e                         |  158.04 |      11.03 | 19.5%        | 9.1%  | 11.9% | 25.6% |
+|   8 | dnb health care s                       |   155.4 |      11.08 | 20.4%        | 9.1%  | 12.2% | 30.9% |
+|   9 | kotak funds - india growth fund         |  153.81 |      10.74 | 19.5%        | 16.1% | 13.2% | 22.2% |
+|  10 | allianz pet and animal wellbeing at     |  153.52 |       11.2 | 21.5%        | 9.9%  | 15.9% | 22.5% |
 
 ### Worst 10 - funds to avoid or exit
 
-|   # | Fund                                       |   Score |   Momentum | Volatility   | 1m     | 3m     | 6m     |
-|----:|:-------------------------------------------|--------:|-----------:|:-------------|:-------|:-------|:-------|
-|   1 | goldman sachs greater china equity p       |  -204.6 |     -22.16 | 53.5%        | -18.3% | -23.4% | -31.8% |
-|   2 | fidelity - emerging markets funds a        | -200.53 |      -19.6 | 41.8%        | -14.5% | -23.3% | -21.5% |
-|   3 | handelsbanken hållbar energi a1            | -202.38 |     -17.76 | 32.5%        | -8.8%  | -17.4% | -34.4% |
-|   4 | nordea kinafond                            | -211.76 |      -15.7 | 22.2%        | -9.0%  | -20.7% | -23.8% |
-|   5 | blackrock - world technology a2            | -151.72 |     -15.43 | 46.0%        | -18.5% | -16.2% | -18.7% |
-|   6 | fidelity - asian special situations fund a |  -151.5 |     -15.38 | 45.7%        | -11.3% | -16.6% | -17.0% |
-|   7 | allianz global metals and mining a         | -157.51 |     -13.97 | 33.3%        | -9.4%  | -20.7% | -18.2% |
-|   8 | swedbank robur technology a                | -124.05 |     -13.36 | 52.8%        | -16.4% | -14.9% | -9.6%  |
-|   9 | cpr invest global gold mines a2            | -108.33 |     -13.13 | 71.1%        | -10.1% | -15.1% | -10.9% |
-|  10 | dnb global emerging markets s              | -144.76 |     -12.68 | 32.4%        | -8.8%  | -16.4% | -14.7% |
+|   # | Fund                                 |   Score |   Momentum | Volatility   | 1m     | 3m     | 6m     |
+|----:|:-------------------------------------|--------:|-----------:|:-------------|:-------|:-------|:-------|
+|   1 | goldman sachs greater china equity p |  -185.1 |     -20.07 | 53.7%        | -13.9% | -23.8% | -28.2% |
+|   2 | blackrock - world technology a2      | -145.37 |     -14.74 | 45.6%        | -16.6% | -14.5% | -20.9% |
+|   3 | cpr invest global gold mines a2      | -108.33 |     -13.13 | 71.1%        | -10.1% | -15.1% | -10.9% |
+|   4 | handelsbanken hållbar energi a1      | -142.33 |     -12.85 | 34.7%        | -3.4%  | -13.7% | -31.9% |
+|   5 | fidelity - emerging markets funds a  | -126.39 |     -12.83 | 45.7%        | -10.5% | -18.5% | -16.2% |
+|   6 | seb teknologifond                    | -123.75 |     -12.56 | 45.8%        | -15.1% | -14.3% | -10.5% |
+|   7 | goldman sachs asia equity income p   | -135.73 |     -12.29 | 34.9%        | -9.0%  | -14.9% | -15.3% |
+|   8 | dnb global emerging markets s        | -131.43 |     -11.44 | 31.9%        | -10.1% | -14.7% | -13.3% |
+|   9 | allianz global metals and mining a   | -128.01 |     -11.32 | 33.1%        | -8.4%  | -21.1% | -12.9% |
+|  10 | franklin technology fund a           | -103.46 |     -11.12 | 52.5%        | -12.1% | -9.4%  | -6.9%  |
 
-### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-11-30
-|   Rank | Fund                                          | 2w   | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
-|-------:|:----------------------------------------------|:-----|:------|:------|:------|:------|:------|:------------|
-|      1 | amundi funds sbi fm india equity a2           | 7.6% | 18.3% | 18.9% | 17.8% | 26.5% | 11.9% | 22.7%       |
-|      2 | healthinvest small & mid cap healthcare       | 7.4% | 14.0% | 18.9% | 14.3% | 28.2% | 27.6% | 55.2%       |
-|      3 | blackrock - india a2                          | 6.2% | 16.9% | 15.6% | 15.3% | 31.2% | 15.6% | 19.4%       |
-|      4 | franklin india fund a                         | 7.9% | 19.4% | 15.3% | 15.1% | 27.9% | 6.7%  | 29.1%       |
-|      5 | kotak funds - india growth fund               | 6.2% | 17.5% | 16.7% | 12.5% | 25.3% | 7.4%  | 13.2%       |
-|      6 | nordea indienfond                             | 3.3% | 16.4% | 15.6% | 13.8% | 27.4% | 15.6% | 31.8%       |
-|      7 | seligson & co global top 25 pharmaceuticals a | 1.9% | 8.4%  | 11.9% | 15.1% | 35.8% | 34.3% | 42.9%       |
-|      8 | bl - american small & mid caps b              | 3.3% | 8.6%  | 15.9% | 14.3% | 22.5% | 14.3% | 14.0%       |
-|      9 | dnb health care s                             | 3.3% | 8.4%  | 12.7% | 13.0% | 29.4% | 26.8% | 37.1%       |
-|     10 | pictet indian equities r                      | 4.2% | 15.6% | 12.7% | 8.9%  | 22.5% | 5.2%  | 22.7%       |
-|     11 | kotak funds - india midcap a                  | 6.4% | 14.0% | 11.7% | 8.1%  | 22.5% | 13.2% | 25.9%       |
-|     12 | swedbank robur healthcare a                   | 0.7% | 6.7%  | 10.7% | 13.8% | 32.4% | 23.6% | 30.6%       |
-|     13 | carnegie indienfond a                         | 4.2% | 14.6% | 13.2% | 9.4%  | 20.2% | 6.2%  | 6.9%        |
-|     14 | skagen global e                               | 1.6% | 5.2%  | 13.8% | 9.9%  | 24.7% | 15.9% | 46.2%       |
-|     15 | blackrock - world healthscience a2            | 0.9% | 4.5%  | 8.9%  | 13.8% | 30.9% | 25.0% | 34.3%       |
-|     16 | c worldwide healthcare select 1a              | 4.2% | 7.2%  | 9.4%  | 11.7% | 25.3% | 13.2% | 18.3%       |
-|     17 | allianz pet and animal wellbeing at           | 0.7% | 4.0%  | 13.0% | 9.4%  | 21.3% | 5.4%  | -0.5%       |
-|     18 | seb läkemedelsfond                            | 0.7% | 5.7%  | 8.4%  | 10.4% | 30.3% | 20.2% | 44.2%       |
-|     19 | bl - equities dividend b                      | 2.3% | 4.7%  | 11.7% | 9.1%  | 19.4% | 14.0% | 29.1%       |
-|     20 | franklin biotechnology discovery fund         | 6.2% | 13.2% | 7.2%  | -0.5% | 22.5% | 26.2% | 103.7%      |
-
-### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-11-30
+### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-01
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
-|      1 | franklin biotechnology discovery fund         | 6.2%  | 13.2% | 7.2%  | -0.5% | 22.5% | 26.2% | 103.7%      |
-|      2 | pictet biotech r                              | 5.2%  | 10.7% | 8.6%  | 2.3%  | 29.7% | 23.0% | 78.2%       |
-|      3 | healthinvest small & mid cap healthcare       | 7.4%  | 14.0% | 18.9% | 14.3% | 28.2% | 27.6% | 55.2%       |
-|      4 | seligson & co global top 25 pharmaceuticals a | 1.9%  | 8.4%  | 11.9% | 15.1% | 35.8% | 34.3% | 42.9%       |
-|      5 | dnb health care s                             | 3.3%  | 8.4%  | 12.7% | 13.0% | 29.4% | 26.8% | 37.1%       |
-|      6 | dnb teknologi s                               | -2.3% | -5.4% | -4.1% | -0.5% | 5.4%  | 24.7% | 169.8%      |
-|      7 | blackrock - world energy a2                   | -1.6% | -7.7% | 0.0%  | 2.1%  | 13.0% | 44.9% | 51.4%       |
-|      8 | alfred berg aktiv r                           | -1.1% | -4.9% | -0.5% | 1.4%  | 10.4% | 37.7% | 105.6%      |
-|      9 | alfred berg norge c                           | -1.4% | -4.1% | 0.2%  | 1.4%  | 8.6%  | 40.0% | 98.6%       |
-|     10 | blackrock - world healthscience a2            | 0.9%  | 4.5%  | 8.9%  | 13.8% | 30.9% | 25.0% | 34.3%       |
-|     11 | swedbank robur healthcare a                   | 0.7%  | 6.7%  | 10.7% | 13.8% | 32.4% | 23.6% | 30.6%       |
-|     12 | seb läkemedelsfond                            | 0.7%  | 5.7%  | 8.4%  | 10.4% | 30.3% | 20.2% | 44.2%       |
-|     13 | pareto aksje norge b                          | -2.7% | -3.6% | -1.8% | 1.4%  | 10.4% | 31.8% | 93.2%       |
-|     14 | dnb smb s                                     | -3.4% | -4.7% | -2.1% | 2.1%  | 2.3%  | 30.3% | 90.1%       |
-|     15 | holberg norge                                 | -1.1% | -2.3% | 3.0%  | 2.1%  | 10.7% | 28.8% | 109.4%      |
-|     16 | blackrock - us basic value a2                 | -0.9% | 1.4%  | 4.7%  | 5.7%  | 15.3% | 27.1% | 63.3%       |
-|     17 | odin norge c                                  | -2.1% | -3.8% | -0.5% | -2.1% | 5.9%  | 32.4% | 104.2%      |
-|     18 | blackrock - us mid-cap value fund a2          | 0.7%  | 2.6%  | 7.9%  | 6.9%  | 14.8% | 26.8% | 50.3%       |
-|     19 | skandia time global                           | -6.7% | -7.7% | -6.0% | -3.4% | 2.3%  | 18.3% | 144.9%      |
-|     20 | evli global placeringsfonden b                | 0.7%  | -1.6% | 7.2%  | 5.4%  | 18.9% | 23.3% | 54.9%       |
+|      1 | franklin india fund a                         | 7.9%  | 19.9% | 19.1% | 16.7% | 29.1% | 10.4% | 31.2%       |
+|      2 | healthinvest small & mid cap healthcare       | 5.7%  | 13.2% | 18.0% | 15.6% | 33.0% | 27.9% | 55.2%       |
+|      3 | amundi funds sbi fm india equity a2           | 5.7%  | 17.5% | 18.0% | 15.3% | 25.3% | 11.2% | 21.9%       |
+|      4 | blackrock - india a2                          | 4.7%  | 14.6% | 13.8% | 14.6% | 27.4% | 14.8% | 17.8%       |
+|      5 | nordea indienfond                             | 2.6%  | 14.8% | 14.3% | 14.3% | 26.5% | 15.9% | 30.9%       |
+|      6 | allianz pet and animal wellbeing at           | 1.6%  | 9.9%  | 15.3% | 13.0% | 26.5% | 10.9% | 2.3%        |
+|      7 | dnb health care s                             | 2.3%  | 9.1%  | 12.5% | 13.8% | 32.1% | 28.2% | 37.7%       |
+|      8 | skagen global e                               | 1.9%  | 8.1%  | 16.9% | 14.6% | 24.7% | 19.7% | 49.3%       |
+|      9 | bl - american small & mid caps b              | 3.3%  | 8.6%  | 15.9% | 14.3% | 22.5% | 14.3% | 14.0%       |
+|     10 | seligson & co global top 25 pharmaceuticals a | 1.2%  | 7.9%  | 11.7% | 14.6% | 33.4% | 35.5% | 42.2%       |
+|     11 | kotak funds - india growth fund               | 4.2%  | 15.3% | 14.8% | 10.9% | 22.7% | 6.9%  | 11.4%       |
+|     12 | swedbank robur healthcare a                   | 0.2%  | 4.5%  | 11.9% | 13.8% | 27.9% | 25.6% | 30.9%       |
+|     13 | pictet indian equities r                      | 3.0%  | 13.8% | 12.2% | 8.4%  | 19.9% | 5.0%  | 21.3%       |
+|     14 | carnegie indienfond a                         | 3.5%  | 13.8% | 12.5% | 9.6%  | 19.9% | 6.4%  | 6.2%        |
+|     15 | seb läkemedelsfond                            | 0.9%  | 4.5%  | 9.1%  | 10.9% | 26.5% | 23.0% | 44.9%       |
+|     16 | kotak funds - india midcap a                  | 4.0%  | 12.5% | 10.2% | 6.9%  | 19.7% | 13.2% | 24.2%       |
+|     17 | pictet biotech r                              | 8.6%  | 8.4%  | 9.1%  | 5.0%  | 26.5% | 27.4% | 80.3%       |
+|     18 | blackrock - world healthscience a2            | -0.5% | 2.8%  | 8.1%  | 11.4% | 25.9% | 25.6% | 33.0%       |
+|     19 | bl - equities dividend b                      | 2.3%  | 5.7%  | 11.9% | 9.6%  | 19.9% | 14.8% | 29.4%       |
+|     20 | c worldwide healthcare select 1a              | 2.8%  | 5.2%  | 8.6%  | 9.6%  | 20.5% | 12.7% | 17.2%       |
+
+### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-01
+|   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
+|-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
+|      1 | pictet biotech r                              | 8.6%  | 8.4%  | 9.1%  | 5.0%  | 26.5% | 27.4% | 80.3%       |
+|      2 | franklin biotechnology discovery fund         | 4.2%  | 11.2% | 6.7%  | 3.3%  | 27.9% | 25.0% | 104.2%      |
+|      3 | healthinvest small & mid cap healthcare       | 5.7%  | 13.2% | 18.0% | 15.6% | 33.0% | 27.9% | 55.2%       |
+|      4 | seligson & co global top 25 pharmaceuticals a | 1.2%  | 7.9%  | 11.7% | 14.6% | 33.4% | 35.5% | 42.2%       |
+|      5 | dnb health care s                             | 2.3%  | 9.1%  | 12.5% | 13.8% | 32.1% | 28.2% | 37.7%       |
+|      6 | blackrock - world energy a2                   | -2.7% | -7.3% | 0.7%  | 1.9%  | 14.3% | 48.3% | 52.4%       |
+|      7 | alfred berg aktiv r                           | -1.4% | -4.3% | 0.9%  | 2.8%  | 11.9% | 40.9% | 108.0%      |
+|      8 | alfred berg norge c                           | -1.1% | -3.6% | 1.6%  | 2.8%  | 10.4% | 43.5% | 100.9%      |
+|      9 | dnb teknologi s                               | -5.4% | -6.5% | -4.1% | -2.1% | 5.9%  | 23.9% | 167.9%      |
+|     10 | pareto aksje norge b                          | -1.4% | -2.1% | 0.9%  | 2.3%  | 11.7% | 35.2% | 96.8%       |
+|     11 | dnb smb s                                     | -2.3% | -4.3% | 0.2%  | 3.5%  | 5.2%  | 34.6% | 94.1%       |
+|     12 | skandia time global                           | -3.8% | -2.9% | -4.1% | 0.9%  | 7.4%  | 23.3% | 152.3%      |
+|     13 | seb läkemedelsfond                            | 0.9%  | 4.5%  | 9.1%  | 10.9% | 26.5% | 23.0% | 44.9%       |
+|     14 | holberg norge                                 | -0.9% | -0.7% | 5.4%  | 4.2%  | 11.9% | 31.5% | 112.3%      |
+|     15 | swedbank robur healthcare a                   | 0.2%  | 4.5%  | 11.9% | 13.8% | 27.9% | 25.6% | 30.9%       |
+|     16 | odin norge c                                  | -1.4% | -2.9% | 1.6%  | 0.5%  | 7.9%  | 36.1% | 107.5%      |
+|     17 | blackrock - world healthscience a2            | -0.5% | 2.8%  | 8.1%  | 11.4% | 25.9% | 25.6% | 33.0%       |
+|     18 | evli global placeringsfonden b                | 0.5%  | 0.7%  | 8.6%  | 5.7%  | 21.3% | 25.0% | 56.7%       |
+|     19 | blackrock - us basic value a2                 | -0.9% | 1.4%  | 4.7%  | 5.9%  | 14.6% | 27.9% | 63.3%       |
+|     20 | blackrock - us mid-cap value fund a2          | 0.2%  | 2.3%  | 8.1%  | 7.2%  | 13.8% | 27.4% | 50.7%       |
 
 ### Funds Appearing in Both Top 20 Assessments
-|   Rank | Fund                                          | 2w   | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
-|-------:|:----------------------------------------------|:-----|:------|:------|:------|:------|:------|:------------|
-|      1 | franklin biotechnology discovery fund         | 6.2% | 13.2% | 7.2%  | -0.5% | 22.5% | 26.2% | 103.7%      |
-|      2 | healthinvest small & mid cap healthcare       | 7.4% | 14.0% | 18.9% | 14.3% | 28.2% | 27.6% | 55.2%       |
-|      3 | seligson & co global top 25 pharmaceuticals a | 1.9% | 8.4%  | 11.9% | 15.1% | 35.8% | 34.3% | 42.9%       |
-|      4 | dnb health care s                             | 3.3% | 8.4%  | 12.7% | 13.0% | 29.4% | 26.8% | 37.1%       |
-|      5 | blackrock - world healthscience a2            | 0.9% | 4.5%  | 8.9%  | 13.8% | 30.9% | 25.0% | 34.3%       |
-|      6 | swedbank robur healthcare a                   | 0.7% | 6.7%  | 10.7% | 13.8% | 32.4% | 23.6% | 30.6%       |
-|      7 | seb läkemedelsfond                            | 0.7% | 5.7%  | 8.4%  | 10.4% | 30.3% | 20.2% | 44.2%       |
+|   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
+|-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
+|      1 | pictet biotech r                              | 8.6%  | 8.4%  | 9.1%  | 5.0%  | 26.5% | 27.4% | 80.3%       |
+|      2 | healthinvest small & mid cap healthcare       | 5.7%  | 13.2% | 18.0% | 15.6% | 33.0% | 27.9% | 55.2%       |
+|      3 | seligson & co global top 25 pharmaceuticals a | 1.2%  | 7.9%  | 11.7% | 14.6% | 33.4% | 35.5% | 42.2%       |
+|      4 | dnb health care s                             | 2.3%  | 9.1%  | 12.5% | 13.8% | 32.1% | 28.2% | 37.7%       |
+|      5 | seb läkemedelsfond                            | 0.9%  | 4.5%  | 9.1%  | 10.9% | 26.5% | 23.0% | 44.9%       |
+|      6 | swedbank robur healthcare a                   | 0.2%  | 4.5%  | 11.9% | 13.8% | 27.9% | 25.6% | 30.9%       |
+|      7 | blackrock - world healthscience a2            | -0.5% | 2.8%  | 8.1%  | 11.4% | 25.9% | 25.6% | 33.0%       |
