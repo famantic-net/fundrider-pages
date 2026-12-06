@@ -37,7 +37,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |   9 | swedbank robur technology a          |  -46.24 |      -5.04 | 54.3%        | 0.7%  | -5.2%  | -9.8%  |
 |  10 | pictet asian equities ex japan r     |  -57.02 |      -5.03 | 32.9%        | 1.4%  | -8.6%  | -11.9% |
 
-### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-05
+### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-06
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
 |      1 | healthinvest small & mid cap healthcare       | 12.2% | 16.4% | 22.7% | 18.0% | 31.5% | 33.7% | 59.6%       |
@@ -61,7 +61,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |     19 | c worldwide healthcare select 1a              | 5.4%  | 7.9%  | 11.2% | 11.7% | 22.2% | 15.3% | 19.7%       |
 |     20 | franklin biotechnology discovery fund         | 10.7% | 13.5% | 10.4% | 1.6%  | 26.2% | 29.7% | 107.0%      |
 
-### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-05
+### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-06
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
 |      1 | pictet biotech r                              | 14.8% | 15.6% | 15.9% | 9.6%  | 32.7% | 32.4% | 89.7%       |
