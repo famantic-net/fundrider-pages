@@ -37,7 +37,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |   9 | baring asia growth a                 |   -68.1 |      -6.38 | 37.8%        | 0.9%  | -11.7% | -8.2%  |
 |  10 | baring hong kong china a             |  -83.32 |      -6.26 | 22.9%        | -4.1% | -9.0%  | -11.5% |
 
-### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-11
+### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-12
 |   Rank | Fund                                          | 2w   | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:-----|:------|:------|:------|:------|:------|:------------|
 |      1 | healthinvest small & mid cap healthcare       | 5.0% | 13.2% | 26.2% | 23.3% | 31.5% | 37.1% | 62.6%       |
@@ -61,7 +61,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |     19 | dnb smb s                                     | 8.1% | 8.1%  | 5.4%  | 10.7% | 19.7% | 46.2% | 109.9%      |
 |     20 | c worldwide healthcare select 1a              | 2.8% | 6.9%  | 11.2% | 14.6% | 24.2% | 16.9% | 20.2%       |
 
-### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-11
+### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-12
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m     | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:-------|:------|:------|:------------|
 |      1 | pictet biotech r                              | 5.2%  | 11.7% | 17.5% | 7.6%   | 28.5% | 30.9% | 87.5%       |
