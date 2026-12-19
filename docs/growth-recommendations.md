@@ -37,7 +37,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |   9 | blackrock - latin american a2        |  -70.71 |      -8.62 | 72.1%        | -3.6% | -11.3% | -6.2%  |
 |  10 | pictet asian equities ex japan r     |  -88.74 |      -7.88 | 33.4%        | 0.0%  | -13.3% | -16.1% |
 
-### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-18
+### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-19
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
 |      1 | healthinvest small & mid cap healthcare       | 3.8%  | 14.8% | 30.3% | 25.0% | 29.7% | 39.0% | 65.6%       |
@@ -61,7 +61,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |     19 | amundi funds volatility world a2              | 4.5%  | 6.7%  | 9.4%  | 10.4% | 11.4% | 18.0% | 2.6%        |
 |     20 | swedbank robur fastighet a                    | 3.3%  | 6.4%  | 14.0% | 10.9% | 9.9%  | 13.8% | 21.9%       |
 
-### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-18
+### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-19
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
 |      1 | healthinvest small & mid cap healthcare       | 3.8%  | 14.8% | 30.3% | 25.0% | 29.7% | 39.0% | 65.6%       |
