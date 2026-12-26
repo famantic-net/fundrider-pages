@@ -37,7 +37,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |   9 | dnb global emerging markets s        |  -63.97 |      -5.83 | 35.5%        | 7.2%  | -12.3% | -8.0%  |
 |  10 | baring global emerging markets a     |  -63.29 |      -5.68 | 34.2%        | 4.0%  | -14.7% | -13.7% |
 
-### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-25
+### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-26
 |   Rank | Fund                                    | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
 |      1 | healthinvest small & mid cap healthcare | 0.7%  | 16.4% | 22.5% | 27.1% | 22.2% | 41.3% | 66.0%       |
@@ -61,7 +61,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |     19 | skagen global e                         | -0.9% | 3.0%  | 6.2%  | 15.1% | 23.0% | 19.4% | 48.6%       |
 |     20 | swedbank robur fastighet a              | 3.3%  | 7.6%  | 12.5% | 12.7% | 9.6%  | 15.6% | 22.7%       |
 
-### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-25
+### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-26
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
 |      1 | healthinvest small & mid cap healthcare       | 0.7%  | 16.4% | 22.5% | 27.1% | 22.2% | 41.3% | 66.0%       |
