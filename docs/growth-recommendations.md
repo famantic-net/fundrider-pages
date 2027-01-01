@@ -37,7 +37,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |   9 | allianz china a-shares at            |     -59 |      -4.78 | 27.2%        | 5.2%  | -9.2%  | -9.0%  |
 |  10 | pictet asian equities ex japan r     |  -52.52 |       -4.7 | 34.0%        | 5.2%  | -15.1% | -13.7% |
 
-### Current Best Short-Term Performers (Integral Score, Top 20) - 2026-12-31
+### Current Best Short-Term Performers (Integral Score, Top 20) - 2027-01-01
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
 |      1 | healthinvest small & mid cap healthcare       | 1.4%  | 6.4%  | 19.1% | 26.5% | 21.1% | 38.0% | 67.1%       |
@@ -61,7 +61,7 @@ Live pages: [Strategy - Ride the Wave](https://famantic-net.github.io/fundrider-
 |     19 | seb nordic small cap fund                     | 3.0%  | 4.7%  | 7.9%  | 11.7% | 18.0% | 15.6% | 21.6%       |
 |     20 | amf aktiefond småbolag                        | 4.2%  | 4.5%  | 9.1%  | 12.5% | 15.9% | 16.9% | 40.6%       |
 
-### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2026-12-31
+### Best Long-Term Growth Assessment (Integral Score, Top 20) - 2027-01-01
 |   Rank | Fund                                          | 2w    | 1m    | 2m    | 3m    | 6m    | 1y    | All Dates   |
 |-------:|:----------------------------------------------|:------|:------|:------|:------|:------|:------|:------------|
 |      1 | dnb smb s                                     | 6.9%  | 14.3% | 10.9% | 16.4% | 28.2% | 52.4% | 124.4%      |
